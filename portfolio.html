@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse our portfolio of stunning photography work - weddings, pre-wedding shoots, baby photography, events, and more.">
+    <title>Portfolio | LensArt Studio</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Lens<span>Art</span></a>
+            <ul class="nav-menu">
+                <span class="nav-close">&times;</span>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Our Portfolio</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Portfolio</p>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <p class="subtitle">Our Work</p>
+                <h2>Capturing Beautiful Moments</h2>
+                <p>Browse through our collection of photographs that showcase our passion and expertise.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="prewedding">Pre-Wedding</button>
+                <button class="filter-btn" data-filter="baby">Baby & Maternity</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+                <button class="filter-btn" data-filter="event">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Wedding Photos -->
+                <div class="gallery-item" data-category="wedding">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#d4af37 0%,#f5e6a3 50%,#d4af37 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        💒</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wedding">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#c9a432 0%,#e8d18c 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        💍</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wedding">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#b8942a 0%,#f0dfa0 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        👰</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+
+                <!-- Pre-Wedding Photos -->
+                <div class="gallery-item" data-category="prewedding">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#e74c3c 0%,#f39c12 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        💑</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="prewedding">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#e67e22 0%,#f1c40f 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        ❤️</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="prewedding">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#d35400 0%,#f39c12 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        🌅</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+
+                <!-- Baby & Maternity Photos -->
+                <div class="gallery-item" data-category="baby">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#ffb6c1 0%,#87ceeb 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        👶</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="baby">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#dda0dd 0%,#98fb98 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        🤰</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="baby">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#ffc0cb 0%,#add8e6 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        🍼</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+
+                <!-- Portrait Photos -->
+                <div class="gallery-item" data-category="portrait">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#2c3e50 0%,#34495e 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        📸</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#1a252f 0%,#2c3e50 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        👨‍💼</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#34495e 0%,#5d6d7e 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        👨‍👩‍👧</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+
+                <!-- Event Photos -->
+                <div class="gallery-item" data-category="event">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#3498db 0%,#9b59b6 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        🎉</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="event">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#8e44ad 0%,#2980b9 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        🎂</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="event">
+                    <div
+                        style="width:100%;height:100%;background:linear-gradient(135deg,#6c3483 0%,#2e86de 100%);display:flex;align-items:center;justify-content:center;font-size:3rem;">
+                        🏢</div>
+                    <div class="gallery-overlay">
+                        <span>🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section bg-dark" style="text-align: center;">
+        <div class="container">
+            <h2 style="color: var(--color-white); margin-bottom: var(--spacing-md);">Like What You See?</h2>
+            <p style="color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto var(--spacing-lg);">
+                Let's create beautiful memories together. Contact us to book your photo session today!
+            </p>
+            <div class="flex-center gap-md" style="flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary btn-lg">Book a Session</a>
+                <a href="#" onclick="openQuickWhatsApp(); return false;" class="btn btn-whatsapp btn-lg">Chat on
+                    WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Lens<span>Art</span> Studio</h3>
+                    <p>Capturing life's beautiful moments with passion and precision. Your story, our craft, timeless
+                        memories.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="YouTube">🎬</a>
+                        <a href="#" aria-label="Pinterest">📌</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Wedding Photography</a></li>
+                        <li><a href="services.html">Pre-Wedding Shoot</a></li>
+                        <li><a href="services.html">Baby Photography</a></li>
+                        <li><a href="services.html">Event Coverage</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Mumbai, Maharashtra</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@lensartstudio.com</li>
+                        <li>🕐 Mon-Sat: 10AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 LensArt Studio. All rights reserved. | Crafted with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-btns">
+        <a href="#" onclick="openQuickWhatsApp(); return false;" class="floating-btn floating-whatsapp"
+            aria-label="Chat on WhatsApp">💬</a>
+        <a href="tel:+919876543210" class="floating-btn floating-call" aria-label="Call us">📞</a>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

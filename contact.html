@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact LensArt Studio for photography bookings. Get in touch via WhatsApp, phone, or our enquiry form.">
+    <title>Contact Us | LensArt Studio</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Lens<span>Art</span></a>
+            <ul class="nav-menu">
+                <span class="nav-close">&times;</span>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Contact Us</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+    </section>
+
+    <section class="section contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p style="margin-bottom:var(--spacing-lg);">Ready to capture your special moments? Reach out to us
+                        through any of the channels below. We typically respond within 24 hours.</p>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-content">
+                            <h4>Visit Our Studio</h4>
+                            <p>123 Photography Lane, Andheri West<br>Mumbai, Maharashtra 400053</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div class="contact-item-content">
+                            <h4>Call Us</h4>
+                            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">✉️</div>
+                        <div class="contact-item-content">
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:hello@lensartstudio.com">hello@lensartstudio.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🕐</div>
+                        <div class="contact-item-content">
+                            <h4>Working Hours</h4>
+                            <p>Monday - Saturday: 10AM - 7PM<br>Sunday: By Appointment Only</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:var(--spacing-xl);">
+                        <h4 style="margin-bottom:var(--spacing-md);">Quick Contact</h4>
+                        <a href="#" onclick="openQuickWhatsApp();return false;" class="btn btn-whatsapp btn-lg"
+                            style="width:100%;margin-bottom:var(--spacing-sm);">
+                            💬 Chat on WhatsApp
+                        </a>
+                        <a href="tel:+919876543210" class="btn btn-dark btn-lg" style="width:100%;">
+                            📞 Call Now
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <h3 style="margin-bottom:var(--spacing-md);">Send an Enquiry</h3>
+                    <p style="margin-bottom:var(--spacing-lg);color:var(--color-gray);">Fill out the form below and
+                        we'll get back to you shortly. Your enquiry will be sent directly to our WhatsApp.</p>
+
+                    <form id="enquiry-form">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com">
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="purpose">Service Interested In *</label>
+                            <select id="purpose" name="purpose" required>
+                                <option value="">Select a service</option>
+                                <option value="Wedding Photography">Wedding Photography</option>
+                                <option value="Pre-Wedding Shoot">Pre-Wedding Shoot</option>
+                                <option value="Baby & Maternity">Baby & Maternity</option>
+                                <option value="Event Coverage">Event Coverage</option>
+                                <option value="Portrait Photography">Portrait Photography</option>
+                                <option value="Product Photography">Product Photography</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message"
+                                placeholder="Tell us about your requirements, event details, or any questions..."
+                                required></textarea>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">
+                            Send via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <p class="subtitle" style="color:var(--color-secondary);">Find Us</p>
+                <h2 style="color:var(--color-white);">Studio Location</h2>
+            </div>
+            <div
+                style="background:#1a1a2e;height:400px;border-radius:var(--radius-lg);display:flex;align-items:center;justify-content:center;flex-direction:column;">
+                <span style="font-size:4rem;margin-bottom:var(--spacing-md);">🗺️</span>
+                <p style="color:rgba(255,255,255,0.7);margin-bottom:var(--spacing-md);">Interactive Map</p>
+                <a href="https://maps.google.com" target="_blank" class="btn btn-primary">Open in Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Lens<span>Art</span> Studio</h3>
+                    <p>Capturing life's beautiful moments with passion and precision.</p>
+                    <div class="footer-social"><a href="#">📘</a><a href="#">📷</a><a href="#">🎬</a><a href="#">📌</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Wedding Photography</a></li>
+                        <li><a href="services.html">Pre-Wedding Shoot</a></li>
+                        <li><a href="services.html">Baby Photography</a></li>
+                        <li><a href="services.html">Event Coverage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Mumbai, Maharashtra</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@lensartstudio.com</li>
+                        <li>🕐 Mon-Sat: 10AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LensArt Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-btns">
+        <a href="#" onclick="openQuickWhatsApp();return false;" class="floating-btn floating-whatsapp">💬</a>
+        <a href="tel:+919876543210" class="floating-btn floating-call">📞</a>
+    </div>
+    <button class="scroll-top">↑</button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
